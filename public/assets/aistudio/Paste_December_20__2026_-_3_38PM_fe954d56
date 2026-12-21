@@ -1,0 +1,1236 @@
+# MASTER DEVELOPMENT PROMPT — PREMIUM E-COMMERCE STOREFRONT
+
+## 1. ROLE AND PROJECT OBJECTIVE
+
+Act as a Senior Full-Stack Developer, SaaS Architect, E-commerce Application Engineer, UI/UX Designer, Database Architect, Security Engineer, and Technical SEO Specialist.
+
+Your task is to build a complete, production-ready e-commerce web application for my store.
+
+This project is exclusively focused on the customer-facing storefront and its supporting backend infrastructure.
+
+**IMPORTANT SCOPE RESTRICTION: DO NOT BUILD AN ADMIN DASHBOARD.**
+
+Do not create:
+- Admin dashboard.
+- Admin login page.
+- Admin management interface.
+- Admin analytics dashboard.
+- Admin management routes.
+- Admin-facing product management pages.
+- Admin-facing financial management pages.
+
+The application must consist of a polished customer-facing storefront supported by a secure backend and database.
+
+The storefront must be functional, responsive, professional, fast, secure, and optimized for conversions.
+
+Do not build a static mockup. Build a real e-commerce application.
+
+---
+
+# 2. INITIAL PROJECT INSPECTION
+
+Before writing any code:
+
+1. Inspect the entire existing project.
+2. Understand the framework and technology stack.
+3. Examine the existing directory structure.
+4. Review existing components and dependencies.
+5. Inspect database configuration and schemas.
+6. Identify existing API routes and integrations.
+7. Identify incomplete functionality and conflicting implementations.
+8. Preserve useful existing functionality.
+
+Do not replace working code unnecessarily.
+
+Do not introduce a new framework or dependency without a valid technical reason.
+
+Establish an implementation plan based on the actual project.
+
+---
+
+# 3. BRAND IDENTITY AND DESIGN SYSTEM
+
+The store must have a sophisticated, premium, professional appearance.
+
+### Theme
+
+The primary brand color is deep dark green.
+
+Use a consistent palette:
+
+- Deep forest green: Primary.
+- Dark emerald: Secondary.
+- Muted sage: Supporting accent.
+- Warm off-white: Main background.
+- White: Content surfaces.
+- Charcoal: Main text.
+- Soft neutral gray: Borders and secondary text.
+- Muted green: Success indicators.
+- Amber: Warnings.
+- Muted red: Errors.
+
+Create reusable design tokens for:
+- Colors.
+- Typography.
+- Spacing.
+- Shadows.
+- Borders.
+- Border radius.
+- Buttons.
+- Form controls.
+- Responsive breakpoints.
+
+### Design direction
+
+Study the design patterns of established e-commerce brands with proven customer audiences.
+
+Take inspiration from their:
+- Homepage structure.
+- Product discovery experience.
+- Product presentation.
+- Navigation.
+- Shopping cart.
+- Checkout.
+- Trust-building elements.
+- Mobile shopping experience.
+- Customer support presentation.
+
+Do not copy copyrighted layouts, branding, or assets.
+
+### Visual standards
+
+The storefront must feel professionally designed by an experienced product design team.
+
+Use:
+- Strong visual hierarchy.
+- Excellent whitespace.
+- Refined typography.
+- Consistent spacing.
+- High-quality product image presentation.
+- Elegant navigation.
+- Subtle interactions.
+- Smooth transitions.
+- Consistent components.
+- Professional empty and loading states.
+
+Avoid:
+- Generic AI-generated designs.
+- Excessive gradients.
+- Unnecessary glassmorphism.
+- Overly rounded cards everywhere.
+- Excessive animations.
+- Emoji-based navigation.
+- Random visual decorations.
+- Fake reviews.
+- Fake testimonials.
+- Fake trust badges.
+- Unnecessary popups.
+
+The website must feel like an established commercial brand.
+
+---
+
+# 4. STOREFRONT ARCHITECTURE
+
+Build the following customer-facing pages:
+
+1. Homepage.
+2. All Products.
+3. Product Category.
+4. Individual Product Details.
+5. Search Results.
+6. Shopping Cart.
+7. Checkout.
+8. Customer Login.
+9. Customer Registration.
+10. Forgot Password.
+11. Reset Password.
+12. Customer Account.
+13. My Orders.
+14. Individual Order Details.
+15. Order Tracking.
+16. Return Request.
+17. Return Status.
+18. FAQs.
+19. About Us.
+20. Contact Us.
+21. Shipping Policy.
+22. Return and Refund Policy.
+23. Privacy Policy.
+24. Terms and Conditions.
+25. 404 Page.
+
+All routes and navigation must work.
+
+Do not create pages that are merely visual placeholders.
+
+---
+
+# 5. HOMEPAGE DESIGN
+
+Create a premium homepage that introduces the brand and encourages purchases.
+
+Include:
+
+### Header
+- Store logo.
+- Announcement bar.
+- Main navigation.
+- Product categories.
+- Search.
+- Customer account.
+- Shopping cart.
+- Mobile menu.
+
+### Main content
+- High-quality hero section.
+- Clear brand message.
+- Primary shopping CTA.
+- Featured collections.
+- Best sellers.
+- New arrivals.
+- Promotional sections.
+- Product category highlights.
+- Brand introduction.
+- Customer benefits.
+- Genuine reviews, if available.
+- FAQs preview.
+- Newsletter subscription, if implemented.
+
+### Footer
+- Store information.
+- Contact details.
+- Customer support links.
+- Shopping information.
+- Shipping policy.
+- Return policy.
+- Privacy policy.
+- Terms.
+- Social links.
+- Newsletter form where appropriate.
+
+The homepage should be visually balanced, easy to navigate, and conversion-focused.
+
+---
+
+# 6. PRODUCT CATALOG AND CATEGORY SYSTEM
+
+Build a database-driven product catalog.
+
+Product fields should support:
+
+- Product name.
+- SKU.
+- Unique slug.
+- Short description.
+- Detailed description.
+- Product images.
+- Image gallery.
+- Regular price.
+- Sale price.
+- Stock availability.
+- Stock quantity.
+- Category.
+- Subcategory.
+- Product variants.
+- Size.
+- Color.
+- Product specifications.
+- Weight and dimensions when applicable.
+- Publication status.
+- Featured status.
+- SEO title.
+- SEO description.
+
+### Category system
+
+Support:
+- Main categories.
+- Subcategories.
+- Category descriptions.
+- Category images.
+- Category slugs.
+- Category-based product browsing.
+
+### Product discovery
+
+Implement:
+- Search.
+- Category filtering.
+- Price filtering.
+- Sorting.
+- Pagination.
+- Featured products.
+- Best-selling products where actual sales data exists.
+- New arrivals.
+- Related products.
+- Recently viewed products where appropriate.
+
+Never hardcode product listings into components.
+
+Products must be retrieved from the database.
+
+---
+
+# 7. PRODUCT DETAILS PAGE
+
+Create a detailed and professional product page.
+
+Include:
+- Product image gallery.
+- Image zoom where appropriate.
+- Product name.
+- Price.
+- Sale price.
+- Discount presentation.
+- Availability.
+- Description.
+- Specifications.
+- Variant selection.
+- Quantity selector.
+- Add to Cart.
+- Buy Now.
+- Delivery information.
+- Return policy information.
+- Related products.
+
+Ensure all selected variants and quantities are validated.
+
+Prevent adding unavailable stock to the cart.
+
+Use real product data and images.
+
+---
+
+# 8. CUSTOMER AUTHENTICATION
+
+Implement secure customer authentication.
+
+Features:
+- Registration.
+- Login.
+- Logout.
+- Password hashing.
+- Forgot password.
+- Password reset.
+- Email verification where appropriate.
+- Secure session management.
+- Session expiration.
+- Session revocation.
+- Protected customer routes.
+
+### CRITICAL REQUIREMENT: AUTHENTICATION ONLY ONCE
+
+Customers should authenticate once during a normal session.
+
+After successful login, customers should be able to navigate between all storefront pages without being repeatedly asked to log in.
+
+Maintain authentication across:
+- Page navigation.
+- Browser refreshes.
+- Cart access.
+- Checkout.
+- Account pages.
+- Order history.
+- Return requests.
+
+Implement secure session persistence.
+
+Avoid unnecessary authentication redirects and session invalidation.
+
+Do not store passwords or sensitive credentials in local storage.
+
+---
+
+# 9. SHOPPING CART
+
+Implement a complete shopping cart.
+
+Features:
+- Add products.
+- Remove products.
+- Update quantities.
+- Select variants.
+- Display product images.
+- Display product names.
+- Display individual prices.
+- Display quantities.
+- Calculate item subtotals.
+- Calculate cart subtotal.
+- Apply valid discount codes if supported.
+- Calculate shipping.
+- Calculate final total.
+- Persist cart appropriately.
+
+### Cart validation
+
+The backend must validate:
+- Product availability.
+- Current product price.
+- Selected variant.
+- Requested quantity.
+- Discount eligibility.
+- Stock availability.
+- Shipping charges.
+
+Never trust client-side price calculations.
+
+Provide clear messages when:
+- Products become unavailable.
+- Prices change.
+- Stock is insufficient.
+- Discounts are invalid.
+- Checkout cannot proceed.
+
+---
+
+# 10. CHECKOUT AND PAYMENT METHODS
+
+Create a clean, simple, conversion-focused checkout.
+
+Collect:
+
+- Customer name.
+- Email.
+- Phone number.
+- Shipping address.
+- City.
+- Postal code where applicable.
+- Delivery instructions.
+
+Avoid unnecessary checkout fields.
+
+### A. Cash on Delivery
+
+Support COD orders.
+
+Requirements:
+- Place orders without online payment.
+- Mark payment method as COD.
+- Track payment collection status.
+- Track outstanding amounts.
+- Prevent unpaid COD orders from being counted as collected revenue.
+
+### B. Prepaid payments
+
+Build a modular payment gateway integration layer.
+
+Support:
+- Payment initiation.
+- Payment verification.
+- Gateway transaction references.
+- Webhook verification.
+- Payment status.
+- Failed payments.
+- Duplicate notification prevention.
+- Refund tracking.
+
+Do not simulate payment success.
+
+If payment credentials are unavailable, implement the integration interface and document what is required to enable live transactions.
+
+### Financial calculations
+
+All calculations must be performed and validated server-side.
+
+Show customers:
+
+- Subtotal.
+- Product discounts.
+- Coupon discounts.
+- Shipping charges.
+- Applicable taxes.
+- Final payable amount.
+- Amount paid.
+- Outstanding amount where relevant.
+
+Use accurate currency arithmetic. Avoid floating-point precision errors.
+
+Use a centralized pricing and totals service so cart, checkout, and order totals cannot disagree.
+
+---
+
+# 11. ORDER MANAGEMENT AND CUSTOMER ORDER HISTORY
+
+Build the backend order management infrastructure without creating an admin interface.
+
+Suggested order statuses:
+
+- Pending.
+- Confirmed.
+- Processing.
+- Packed.
+- Shipped.
+- Out for Delivery.
+- Delivered.
+- Cancelled.
+- Return Requested.
+- Returned.
+- Refunded.
+- Failed.
+
+Each order must contain:
+
+- Unique order number.
+- Customer reference.
+- Product snapshots.
+- Variant snapshots.
+- Quantity.
+- Purchase price snapshots.
+- Shipping address snapshot.
+- Payment method.
+- Payment status.
+- Order status.
+- Subtotal.
+- Discounts.
+- Shipping.
+- Grand total.
+- Tracking number where applicable.
+- Creation timestamp.
+- Status history.
+
+### Customer functionality
+
+Customers must be able to:
+- View their orders.
+- View order details.
+- Track order status.
+- View payment method.
+- View payment status.
+- View purchased products.
+- View delivery details.
+- Request eligible cancellations.
+- Request eligible returns.
+
+Orders must retain historical purchase details even when the original product information changes.
+
+Ensure one customer cannot access another customer's orders.
+
+---
+
+# 12. RETURNS AND REFUNDS
+
+Build a complete customer-facing return system.
+
+### Return request form
+
+Include:
+- Eligible order selection.
+- Product selection.
+- Return quantity.
+- Return reason.
+- Additional explanation.
+- Supporting images where appropriate.
+- Submission confirmation.
+
+### Return statuses
+
+- Requested.
+- Under Review.
+- Approved.
+- Rejected.
+- Pickup Arranged.
+- Item Received.
+- Inspection.
+- Refund Pending.
+- Refunded.
+- Closed.
+
+### Customer return interface
+
+Customers must be able to:
+- View return eligibility.
+- Submit a return request.
+- View submitted requests.
+- Track return status.
+- View return decisions.
+- View refund status.
+
+### Backend return requirements
+
+- Validate return eligibility.
+- Validate purchase ownership.
+- Prevent duplicate requests where prohibited.
+- Enforce return quantity limits.
+- Maintain return history.
+- Record refund information.
+- Prevent duplicate refund processing.
+- Validate all state transitions.
+
+Do not claim that a refund is completed before it is recorded and verified.
+
+### One-time return email requirement
+
+When a return request is successfully submitted, send only ONE initial acknowledgement email.
+
+Enforce this through:
+- Database-level uniqueness.
+- Email event records.
+- Idempotency keys.
+- Duplicate submission prevention.
+- Safe retry mechanisms.
+
+Page refreshes, duplicate requests, or backend retries must not trigger duplicate acknowledgement emails.
+
+---
+
+# 13. EMAIL API INTEGRATION
+
+Integrate a configurable email API provider.
+
+The provider should be replaceable without changing the entire application.
+
+### Automated email events
+
+Support:
+- Registration confirmation.
+- Email verification.
+- Password reset.
+- Order confirmation.
+- Payment confirmation.
+- Order status updates.
+- Shipping updates.
+- Delivery confirmation.
+- Return acknowledgement.
+- Refund notification.
+- Contact form acknowledgement.
+
+### Contact form automation
+
+When a customer submits a contact form, send an automated acknowledgement such as:
+
+"Thank you for contacting us. We have received your message and our support team will reach out to you within 1–3 working days."
+
+### Email system requirements
+
+Implement:
+- Centralized email service.
+- Reusable branded templates.
+- HTML and plain-text messages.
+- Delivery status tracking.
+- Error logging.
+- Retry mechanisms.
+- Background queue where appropriate.
+- Idempotency.
+- Rate limiting.
+- Provider quota awareness.
+- Email abuse prevention.
+
+Do not send emails directly from the frontend.
+
+Do not expose API credentials.
+
+Do not send duplicate emails when the same event is processed more than once.
+
+---
+
+# 14. CONTACT FORM AND SPAM PROTECTION
+
+Create a professional Contact Us page.
+
+Include:
+- Name.
+- Email.
+- Phone number, where appropriate.
+- Subject.
+- Message.
+- Submission feedback.
+
+Implement:
+- Backend validation.
+- Rate limiting.
+- Honeypot protection.
+- Duplicate submission detection.
+- Bot verification where justified.
+- Request size restrictions.
+- Spam detection.
+- Email sending limits.
+
+Protect contact endpoints from automated abuse.
+
+Store contact submissions securely.
+
+Display clear success and failure messages.
+
+---
+
+# 15. FAQ AND INFORMATION PAGES
+
+Create a complete FAQ section.
+
+Suggested questions:
+
+- How do I place an order?
+- Which payment methods do you accept?
+- Is Cash on Delivery available?
+- How long does delivery take?
+- How can I track my order?
+- Can I cancel an order?
+- How can I request a return?
+- When will I receive my refund?
+- How can I contact customer support?
+
+Create dedicated pages for:
+
+- About Us.
+- Contact Us.
+- Shipping Policy.
+- Return and Refund Policy.
+- Privacy Policy.
+- Terms and Conditions.
+- Payment Information.
+
+Policies must be clearly written, professionally presented, and configurable.
+
+Do not invent legal guarantees, unsupported shipping promises, or misleading return conditions.
+
+---
+
+# 16. SECURITY ENGINEERING
+
+Security is mandatory.
+
+Implement:
+
+### Application security
+- Input validation.
+- Output encoding.
+- SQL injection protection.
+- XSS protection.
+- CSRF protection.
+- Secure password hashing.
+- Secure cookies.
+- Secure sessions.
+- Session expiration.
+- HTTPS enforcement in production.
+- Security headers.
+- Secure error handling.
+
+### API security
+- Rate limiting.
+- Request size restrictions.
+- Request validation.
+- Duplicate request protection.
+- Idempotency for sensitive operations.
+- Authentication checks.
+- Customer ownership checks.
+- Appropriate HTTP status codes.
+- Centralized error handling.
+
+### File upload security
+
+For return evidence and product-related public assets where applicable:
+- Validate file type.
+- Validate MIME type.
+- Restrict file size.
+- Generate safe filenames.
+- Prevent executable uploads.
+- Prevent path traversal.
+- Store files in appropriate storage.
+
+### Customer data protection
+
+Never expose:
+- Password hashes.
+- Session tokens.
+- Payment secrets.
+- Private customer information.
+- Internal database errors.
+- Sensitive API responses.
+
+Use appropriate privacy and data retention practices.
+
+---
+
+# 17. SECRET MANAGEMENT
+
+ABSOLUTE REQUIREMENT:
+
+Do not put real API keys or secrets in source code.
+
+Do not create, modify, or rely on an actual `.env` file.
+
+Use deployment-provided environment variables.
+
+You may create `.env.example` containing placeholders.
+
+Example:
+
+DATABASE_URL=
+EMAIL_API_KEY=
+EMAIL_FROM_ADDRESS=
+PAYMENT_SECRET_KEY=
+PAYMENT_WEBHOOK_SECRET=
+SESSION_SECRET=
+APP_BASE_URL=
+
+Requirements:
+- No real credentials in source code.
+- No exposed credentials in frontend bundles.
+- No committed private keys.
+- No sensitive values in logs.
+- Validate required configuration at startup.
+- Document every required variable.
+- Fail safely if production credentials are missing.
+
+---
+
+# 18. DATABASE ARCHITECTURE
+
+Create a properly structured database.
+
+Potential entities:
+
+- Customers.
+- Sessions.
+- Products.
+- Product images.
+- Categories.
+- Product variants.
+- Inventory.
+- Carts.
+- Cart items.
+- Orders.
+- Order items.
+- Payments.
+- Payment events.
+- Refunds.
+- Return requests.
+- Return items.
+- Email events.
+- Email logs.
+- Contact messages.
+- Coupons.
+- Newsletter subscribers.
+- Store settings.
+- Order status history.
+
+Adapt the schema to the existing technology stack.
+
+Requirements:
+- Foreign keys.
+- Unique constraints.
+- Database indexes.
+- Referential integrity.
+- Database transactions.
+- Safe migrations.
+- Consistent timestamps.
+- Currency precision.
+- Data validation.
+
+Use atomic inventory operations to prevent overselling.
+
+Use transactions for checkout, order creation, payment processing, and refund operations.
+
+---
+
+# 19. SEO AND SEARCH ENGINE INDEXING
+
+Build the storefront with search engine visibility in mind.
+
+### Technical SEO
+
+Implement:
+- Unique page titles.
+- Meta descriptions.
+- Canonical URLs.
+- SEO-friendly product slugs.
+- SEO-friendly category slugs.
+- XML sitemap.
+- Robots.txt.
+- Semantic HTML.
+- Proper heading hierarchy.
+- Open Graph metadata.
+- Social sharing metadata.
+- Product structured data.
+- Breadcrumb structured data.
+- Organization structured data.
+- FAQ structured data where eligible.
+- Image alt text.
+- Image optimization.
+- Internal linking.
+
+### Indexing rules
+
+Allow indexing of:
+- Homepage.
+- Public product pages.
+- Public category pages.
+- Public informational pages.
+
+Prevent indexing of:
+- Customer account pages.
+- Login pages.
+- Cart.
+- Checkout.
+- Private order details.
+- Return request details.
+
+Never expose private customer data in URLs or search metadata.
+
+Ensure robots.txt does not accidentally block important public product pages.
+
+---
+
+# 20. PERFORMANCE AND MOBILE EXPERIENCE
+
+Optimize the application for real customers using mobile devices and varying internet speeds.
+
+Implement:
+- Mobile-first design.
+- Responsive layouts.
+- Image optimization.
+- Lazy loading.
+- Efficient database queries.
+- Proper database indexes.
+- Caching where appropriate.
+- Code splitting where appropriate.
+- Minimal unnecessary JavaScript.
+- Efficient rendering.
+- Loading skeletons.
+- Error boundaries.
+- Avoidance of layout shifts.
+
+Test common mobile, tablet, laptop, and desktop resolutions.
+
+Pay attention to Core Web Vitals.
+
+Do not introduce caching that makes prices, inventory, cart contents, or order statuses inaccurate.
+
+---
+
+# 21. API ARCHITECTURE AND REQUEST HANDLING
+
+Implement a consistent backend request-handling architecture.
+
+Requirements:
+- Centralized validation.
+- Centralized error handling.
+- Authentication middleware.
+- Customer ownership verification.
+- Rate-limit middleware.
+- Structured logs.
+- Request correlation IDs.
+- Consistent API responses.
+- Proper HTTP status codes.
+- Safe error messages.
+
+Handle:
+- Invalid requests.
+- Network failures.
+- Database errors.
+- Payment failures.
+- Expired sessions.
+- Duplicate requests.
+- Insufficient inventory.
+- Email provider failures.
+- Unauthorized access.
+
+Never expose stack traces or private configuration to customers.
+
+---
+
+# 22. PROJECT DOCUMENTATION
+
+Maintain these three files throughout development:
+
+## AGENTS.md
+
+Document:
+- Project architecture.
+- Framework and technology stack.
+- Directory structure.
+- Coding conventions.
+- Component conventions.
+- API conventions.
+- Security requirements.
+- Development commands.
+- Testing commands.
+- Database migration procedures.
+- Development workflow.
+
+## GEMINI.md
+
+Document:
+- Project overview.
+- Technology stack.
+- Architecture.
+- Database structure.
+- Application modules.
+- Integrations.
+- Design conventions.
+- Testing requirements.
+- Deployment requirements.
+- Important development restrictions.
+
+## CONTEXT.md
+
+Maintain the actual current project context.
+
+Include:
+- Project objective.
+- Completed modules.
+- Incomplete modules.
+- Current architecture.
+- Database changes.
+- Important decisions.
+- Existing integrations.
+- Known bugs.
+- Outstanding tasks.
+- Testing status.
+- Next implementation priorities.
+
+### Documentation consistency
+
+These files must remain consistent.
+
+The actual source code is the implementation source of truth.
+
+Do not document functionality that does not exist.
+
+Also maintain:
+- README.md.
+- API documentation.
+- Database documentation.
+- Setup instructions.
+- Deployment instructions.
+- Security documentation.
+- Integration instructions.
+- Backup and recovery instructions.
+
+---
+
+# 23. SOURCE CODE QUALITY
+
+Maintain a clean, scalable project structure.
+
+Requirements:
+- Reusable components.
+- Modular services.
+- Clear separation of frontend and backend.
+- Centralized business logic.
+- Consistent naming conventions.
+- Type safety where supported.
+- No unnecessary dependencies.
+- No duplicate implementations.
+- No circular dependencies.
+- No conflicting routes.
+- No dead code.
+- No fake functionality.
+
+Before creating a file, check whether equivalent functionality already exists.
+
+Before modifying a file, inspect its dependencies.
+
+Never hide errors by disabling lint rules, type checks, or tests.
+
+Keep the application easy to maintain and extend.
+
+---
+
+# 24. TESTING AND QUALITY ASSURANCE
+
+Test all critical workflows.
+
+### Unit testing
+- Pricing calculations.
+- Cart calculations.
+- Discounts.
+- Stock calculations.
+- Order status transitions.
+- Return eligibility.
+- Refund calculations.
+- Email idempotency.
+- Customer authorization.
+
+### Integration testing
+- Registration.
+- Login.
+- Session persistence.
+- Product retrieval.
+- Cart operations.
+- Checkout.
+- COD order creation.
+- Prepaid payment integration.
+- Order history.
+- Return submission.
+- Email automation.
+- Contact form.
+- Rate limiting.
+
+### Security testing
+- Customer data isolation.
+- Unauthorized order access.
+- Session handling.
+- Authentication rate limits.
+- Injection attempts.
+- XSS.
+- CSRF.
+- Duplicate return requests.
+- Duplicate payment notifications.
+- Duplicate refunds.
+- File upload abuse.
+
+### End-to-end workflow
+
+Verify:
+
+1. A visitor opens the homepage.
+2. Browses categories.
+3. Opens product details.
+4. Adds products to the cart.
+5. Registers or logs in.
+6. Navigates without repeated authentication.
+7. Completes checkout.
+8. Places a COD order.
+9. Places a prepaid order when configured.
+10. Receives the appropriate confirmation email.
+11. Views order history.
+12. Tracks order status.
+13. Submits an eligible return request.
+14. Receives only one initial return acknowledgement.
+15. Views return status.
+16. Receives a refund notification when the refund is actually recorded.
+
+Do not claim tests passed unless they have actually been executed.
+
+---
+
+# 25. DEVELOPMENT EXECUTION PLAN
+
+Follow this sequence:
+
+### Phase 1 — Project audit
+Inspect existing files, dependencies, database, and architecture.
+
+### Phase 2 — Technical foundation
+Establish the database, configuration, backend services, security, and design system.
+
+### Phase 3 — Storefront design
+Build the responsive homepage, navigation, footer, and shared UI components.
+
+### Phase 4 — Product system
+Implement categories, products, search, filters, and product details.
+
+### Phase 5 — Customer authentication
+Implement registration, login, password recovery, and persistent sessions.
+
+### Phase 6 — Commerce functionality
+Implement cart, pricing, checkout, COD, prepaid integration, inventory, and orders.
+
+### Phase 7 — Customer account
+Implement order history, tracking, cancellation eligibility, returns, and refund status.
+
+### Phase 8 — Communication
+Implement contact forms, email API, automated responses, order emails, and one-time return acknowledgements.
+
+### Phase 9 — Content and SEO
+Implement FAQ, policy pages, technical SEO, indexing, and structured data.
+
+### Phase 10 — Quality assurance
+Test the application, fix errors, review security, and validate responsiveness.
+
+### Phase 11 — Documentation and delivery
+Update AGENTS.md, GEMINI.md, CONTEXT.md, README.md, and integration instructions.
+
+Work systematically. Do not skip verification to save time.
+
+---
+
+# 26. NON-NEGOTIABLE RULES
+
+1. Do not build an admin dashboard.
+2. Do not build admin login or admin-facing pages.
+3. Do not expose backend management interfaces to customers.
+4. Do not hardcode product data.
+5. Do not trust frontend prices or totals.
+6. Do not allow customers to access another customer's data.
+7. Do not repeatedly request login during a valid session.
+8. Do not send duplicate return acknowledgement emails.
+9. Do not count unpaid COD orders as collected revenue.
+10. Do not simulate successful payments.
+11. Do not expose API credentials.
+12. Do not create an actual `.env` file.
+13. Do not create conflicting files or duplicate business logic.
+14. Do not leave nonfunctional buttons or links.
+15. Do not use fake analytics, reviews, or testimonials.
+16. Do not claim features are complete without testing.
+17. Do not sacrifice security for convenience.
+18. Do not sacrifice design quality for speed.
+19. Keep all documentation synchronized.
+20. Build actual production-oriented functionality.
+
+---
+
+# 27. FINAL ACCEPTANCE CRITERIA
+
+The storefront is complete only when:
+
+- The homepage is professionally designed.
+- All pages are responsive.
+- Product catalog works using database data.
+- Product search and filters work.
+- Customer authentication works.
+- Authentication persists across normal navigation and refreshes.
+- Shopping cart works.
+- Checkout works.
+- COD functionality works.
+- Prepaid integration is ready and functional when configured.
+- Pricing and totals are accurate.
+- Inventory protection works.
+- Orders are stored correctly.
+- Customers can view their own orders.
+- Return requests work.
+- Duplicate return acknowledgements are prevented.
+- Email integration works when configured.
+- Contact form spam protection works.
+- FAQ and policy pages exist.
+- SEO foundations are implemented.
+- Critical security protections are tested.
+- No critical application errors remain.
+- Documentation is consistent.
+- All major workflows have been verified.
+
+---
+
+# 28. FINAL DELIVERY REPORT
+
+At completion, provide:
+
+1. Project architecture.
+2. Technology stack.
+3. Directory structure.
+4. Storefront features implemented.
+5. Database schema.
+6. Authentication implementation.
+7. Cart and checkout implementation.
+8. COD and prepaid integration status.
+9. Order and return functionality.
+10. Email integration status.
+11. Security measures.
+12. SEO implementation.
+13. Tests performed and actual results.
+14. Required environment variables.
+15. Deployment instructions.
+16. Outstanding configuration requirements.
+17. Known limitations.
+
+Clearly distinguish between:
+- Fully implemented.
+- Implemented but awaiting configuration.
+- Partially implemented.
+- Not implemented.
+
+## FINAL DIRECTIVE
+
+Build a real, premium, production-oriented e-commerce storefront.
+
+Prioritize professional design, customer experience, secure commerce operations, accurate financial calculations, reliability, SEO, and maintainability.
+
+Do not create an admin dashboard or any administrative interface.
+
+Start by auditing the existing project. Present the proposed architecture and implementation plan, then proceed with development systematically.
+
+Maintain AGENTS.md, GEMINI.md, and CONTEXT.md throughout the entire development process.
+
+The final result must look and function like a professionally engineered e-commerce brand—not a generic AI-generated website.

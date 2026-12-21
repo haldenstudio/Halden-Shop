@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Moss",
+  "description": "Generalized multi-category e-commerce storefront with centralized branding and catalog configuration, Cash on Delivery checkout, and secure customer accounts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
